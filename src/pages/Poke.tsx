@@ -9,13 +9,14 @@ import { useEffect, useState } from "react";
  *     - [undefined, res] if the promise resolves
  *     - Tada should be awaitable
  *
- * 2. Change the useEffect contents to use await tada
+ * Bonus: properly type the tada function
+ */
+
+/**
+ * 2. Change the useEffect contents to use the tada function
  *
  *    - Remove use of .then from the useEffect
- *    - Use await tada instead
- *
- * 3. Bonus: properly type the tada function
- *
+ *    - Use "await tada" instead
  */
 export default function Poke() {
   const [pokemon, setPokemon] = useState(null);
@@ -29,7 +30,7 @@ export default function Poke() {
           console.log("parsed json");
           console.log(res);
           setPokemon(res);
-        })
+        }),
       );
     });
   }, []);
