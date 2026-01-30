@@ -1,9 +1,7 @@
 import { useEffect, useState } from "react";
 
 /***
- * 1. Should fetch one time, each time the URL prop changes.
- *
- *    The parent component is not changing the URL currently, just consider what would happen if it did.
+ * 1. Should fetch one time when the component mounts
  *
  * (Hint: It is currently an infinite loop. Don't kill your browser window.)
  */
